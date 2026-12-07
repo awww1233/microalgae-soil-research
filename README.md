@@ -75,3 +75,12 @@ python -m http.server 8000
 ## 许可
 
 可按需补充 License（如 MIT）。内容版权归你本人所有，请勿直接发布他人版权素材。
+
+## 3D 海上田园游戏
+
+研究主页同时收录了可直接游玩的人工智能项目实践作品《潮汐一隅》：
+
+- 游戏地址：<https://awww1233.github.io/microalgae-soil-research/game/>
+- AI 应用学习笔记：<https://awww1233.github.io/ai-application-research-journal/>
+
+游戏包含采集、建房、开垦、播种、浇水、收获、昼夜与自动存档等完整玩法。
