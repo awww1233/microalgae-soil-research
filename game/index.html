@@ -1,0 +1,313 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#143a36">
+  <title>潮汐一隅 · 海上田园</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <svg class="svg-defs" aria-hidden="true">
+    <symbol id="i-leaf" viewBox="0 0 24 24">
+      <path d="M20.5 3.5C12 3.7 5.7 7.1 5.7 13.1c0 2.8 1.9 5 4.7 5 5.8 0 9.3-6.2 10.1-14.6Z"/>
+      <path d="M4 21c2.7-5.6 6.5-9.1 11.4-11.8"/>
+    </symbol>
+    <symbol id="i-axe" viewBox="0 0 24 24">
+      <path d="m4 20 10.8-10.8"/>
+      <path d="M12.5 4.2c2.4-1.1 5.4-.7 7.3 1.2-.8 2.9-3.1 5.2-6 6l-3.2-3.2c.2-1.5.9-2.9 1.9-4Z"/>
+    </symbol>
+    <symbol id="i-hoe" viewBox="0 0 24 24">
+      <path d="m4 20 12.5-12.5"/>
+      <path d="M14.2 5.3 18.7 3l2.3 2.3-2.4 4.5-4.4-4.5Z"/>
+    </symbol>
+    <symbol id="i-seed" viewBox="0 0 24 24">
+      <path d="M12 20c-4.4 0-7-3.2-7-7 0-5.4 5.1-9.7 7-11 1.9 1.3 7 5.6 7 11 0 3.8-2.6 7-7 7Z"/>
+      <path d="M12 18c0-4 1.2-7.2 3.7-9.8"/>
+    </symbol>
+    <symbol id="i-water" viewBox="0 0 24 24">
+      <path d="M12 2.8C9.4 6 5.5 10.2 5.5 14.3a6.5 6.5 0 0 0 13 0C18.5 10.2 14.6 6 12 2.8Z"/>
+      <path d="M9 15.2c.3 1.5 1.2 2.3 2.7 2.5"/>
+    </symbol>
+    <symbol id="i-hammer" viewBox="0 0 24 24">
+      <path d="m4 20 10.2-10.2"/>
+      <path d="m11.6 3.2 2.5-1 6.7 6.7-1 2.5-2.6.8-6.4-6.4.8-2.6Z"/>
+    </symbol>
+    <symbol id="i-basket" viewBox="0 0 24 24">
+      <path d="M4 9h16l-1.4 10H5.4L4 9Z"/>
+      <path d="m8 9 2-5m6 5-2-5M8 13v3m4-3v3m4-3v3"/>
+    </symbol>
+    <symbol id="i-wood" viewBox="0 0 24 24">
+      <path d="M4 8.5h13v9H4z"/>
+      <path d="M17 6h3v8h-3M4 8.5 7 6h10M7 6v11.5M4 11.5h13"/>
+    </symbol>
+    <symbol id="i-stone" viewBox="0 0 24 24">
+      <path d="m5 17 2-8 6-4 6 5-1 8-7 2-6-3Z"/>
+      <path d="m7 9 6 3 6-2M13 12l-2 8"/>
+    </symbol>
+    <symbol id="i-food" viewBox="0 0 24 24">
+      <path d="M12 8c-4 0-7 3.3-7 7.4C5 19 8 21 12 21s7-2 7-5.6C19 11.3 16 8 12 8Z"/>
+      <path d="M12 8c0-2.8 1.5-4.8 4.5-5.8M12 8c-.8-2.5-2.3-4-4.5-4.7"/>
+    </symbol>
+    <symbol id="i-clock" viewBox="0 0 24 24">
+      <circle cx="12" cy="12" r="8.5"/>
+      <path d="M12 7v5l3.5 2"/>
+    </symbol>
+    <symbol id="i-sun" viewBox="0 0 24 24">
+      <circle cx="12" cy="12" r="4"/>
+      <path d="M12 2v2m0 16v2M2 12h2m16 0h2M4.9 4.9l1.4 1.4m11.4 11.4 1.4 1.4m0-14.2-1.4 1.4M6.3 17.7l-1.4 1.4"/>
+    </symbol>
+    <symbol id="i-sound" viewBox="0 0 24 24">
+      <path d="M5 9v6h4l5 4V5L9 9H5Z"/>
+      <path d="M17 9.2c1.6 1.5 1.6 4.1 0 5.6M19.5 6.7c3 3 3 7.6 0 10.6"/>
+    </symbol>
+    <symbol id="i-muted" viewBox="0 0 24 24">
+      <path d="M5 9v6h4l5 4V5L9 9H5Z"/>
+      <path d="m17 9 5 5m0-5-5 5"/>
+    </symbol>
+    <symbol id="i-help" viewBox="0 0 24 24">
+      <circle cx="12" cy="12" r="9"/>
+      <path d="M9.8 9a2.3 2.3 0 1 1 3.3 2.1c-.8.4-1.1.9-1.1 1.9M12 17h.01"/>
+    </symbol>
+    <symbol id="i-rotate-left" viewBox="0 0 24 24">
+      <path d="M4 8h5V3"/>
+      <path d="M4.6 8a8 8 0 1 0 1.9-3"/>
+    </symbol>
+    <symbol id="i-rotate-right" viewBox="0 0 24 24">
+      <path d="M20 8h-5V3"/>
+      <path d="M19.4 8a8 8 0 1 1-1.9-3"/>
+    </symbol>
+    <symbol id="i-plus" viewBox="0 0 24 24">
+      <path d="M12 5v14M5 12h14"/>
+    </symbol>
+    <symbol id="i-minus" viewBox="0 0 24 24">
+      <path d="M5 12h14"/>
+    </symbol>
+    <symbol id="i-reset" viewBox="0 0 24 24">
+      <path d="M4 8h5V3"/>
+      <path d="M4.6 8a8 8 0 1 0 1.9-3"/>
+    </symbol>
+    <symbol id="i-bed" viewBox="0 0 24 24">
+      <path d="M3 18V8m18 10v-6a2 2 0 0 0-2-2h-8v6M3 15h18M3 12h8"/>
+      <circle cx="6.5" cy="9.5" r="1.5"/>
+    </symbol>
+    <symbol id="i-close" viewBox="0 0 24 24">
+      <path d="m6 6 12 12M18 6 6 18"/>
+    </symbol>
+    <symbol id="i-spark" viewBox="0 0 24 24">
+      <path d="M12 2c.6 5.7 4.3 9.4 10 10-5.7.6-9.4 4.3-10 10-.6-5.7-4.3-9.4-10-10 5.7-.6 9.4-4.3 10-10Z"/>
+    </symbol>
+    <symbol id="i-carrot" viewBox="0 0 24 24">
+      <path d="M13 8c2.5-2.4 5.1-2.7 7.1-1.8.5 2-1 4.5-3.8 6.8L9.2 21 3 14.8 9 9.8C10.6 9 11.8 8.5 13 8Z"/>
+      <path d="M11 6c-.6-1.8-.2-3.4 1.2-4.5M14.3 5.8c1.2-1.6 2.7-2.4 4.4-2.2"/>
+    </symbol>
+    <symbol id="i-tomato" viewBox="0 0 24 24">
+      <circle cx="12" cy="14" r="7"/>
+      <path d="M12 7c-1-2-2.2-3.4-4-4m4 4c.9-2 2.1-3.4 4-4M12 7v7m0-7-3 2m3-2 3 2"/>
+    </symbol>
+    <symbol id="i-pumpkin" viewBox="0 0 24 24">
+      <path d="M12 7c-5 0-8 3.2-8 7.2 0 3.8 3 6.8 8 6.8s8-3 8-6.8C20 10.2 17 7 12 7Z"/>
+      <path d="M12 7v14m-4-13.2c-1.5 2.4-1.8 6.6 0 12.8m8-12.8c1.5 2.4 1.8 6.6 0 12.8M10 5c.4-1.4 1.2-2.5 2.4-3.4 1 1.1 1.4 2.3 1.4 3.6"/>
+    </symbol>
+  </svg>
+
+  <main id="game" aria-label="潮汐一隅海上田园游戏">
+    <canvas id="scene" role="img" aria-label="一座可旋转观察的低多边形海上小岛"></canvas>
+    <div class="canvas-vignette" aria-hidden="true"></div>
+    <div id="dayWash" class="day-wash" aria-hidden="true"></div>
+
+    <header class="topbar">
+      <div class="brand">
+        <span class="brand-mark"><svg><use href="#i-leaf"></use></svg></span>
+        <span class="brand-copy">
+          <strong>潮汐一隅</strong>
+          <small>孤岛田园手记</small>
+        </span>
+      </div>
+
+      <section class="day-card" aria-label="日期和时间">
+        <span class="day-card-icon"><svg><use href="#i-sun"></use></svg></span>
+        <div class="day-card-text">
+          <strong id="clockTime">08:00</strong>
+          <span><b id="dayNumber">第 1 天</b><i>·</i><em id="weatherText">晴间多云</em></span>
+        </div>
+        <button id="restButton" class="icon-button day-rest" type="button" title="休息到清晨" aria-label="休息到清晨">
+          <svg><use href="#i-bed"></use></svg>
+        </button>
+      </section>
+
+      <div class="top-actions">
+        <div class="resource-strip" aria-label="随身资源">
+          <span class="resource-chip" title="木材"><svg><use href="#i-wood"></use></svg><b id="woodCount">2</b></span>
+          <span class="resource-chip" title="石块"><svg><use href="#i-stone"></use></svg><b id="stoneCount">0</b></span>
+          <span class="resource-chip" title="淡水"><svg><use href="#i-water"></use></svg><b id="waterCount">9</b></span>
+          <button id="eatButton" class="resource-chip chip-button" type="button" title="食用一份食物，恢复体力" aria-label="食用一份食物，恢复体力">
+            <svg><use href="#i-food"></use></svg><b id="foodCount">2</b>
+          </button>
+        </div>
+        <button id="soundButton" class="icon-button" type="button" title="开关声音" aria-label="开关声音">
+          <svg><use href="#i-sound"></use></svg>
+        </button>
+        <button id="helpButton" class="icon-button" type="button" title="游戏说明" aria-label="打开游戏说明">
+          <svg><use href="#i-help"></use></svg>
+        </button>
+      </div>
+    </header>
+
+    <aside class="quest-panel" aria-labelledby="questTitle">
+      <div class="quest-head">
+        <div>
+          <span>岛居手册</span>
+          <h2 id="questTitle">今天的落脚计划</h2>
+        </div>
+        <b id="questCount">0/5</b>
+      </div>
+      <div class="quest-progress" aria-hidden="true"><i id="questProgress"></i></div>
+      <ol id="questList" class="quest-list"></ol>
+      <p class="quest-tip"><svg><use href="#i-spark"></use></svg><span>完成所有计划，点亮求救烽火。</span></p>
+    </aside>
+
+    <div class="camera-tools" aria-label="视角控制">
+      <button id="rotateLeft" class="camera-button" type="button" title="向左旋转视角" aria-label="向左旋转视角">
+        <svg><use href="#i-rotate-left"></use></svg>
+      </button>
+      <button id="zoomIn" class="camera-button" type="button" title="放大" aria-label="放大视角">
+        <svg><use href="#i-plus"></use></svg>
+      </button>
+      <button id="resetCamera" class="camera-button" type="button" title="重置视角" aria-label="重置视角">
+        <svg><use href="#i-reset"></use></svg>
+      </button>
+      <button id="zoomOut" class="camera-button" type="button" title="缩小" aria-label="缩小视角">
+        <svg><use href="#i-minus"></use></svg>
+      </button>
+      <button id="rotateRight" class="camera-button" type="button" title="向右旋转视角" aria-label="向右旋转视角">
+        <svg><use href="#i-rotate-right"></use></svg>
+      </button>
+    </div>
+
+    <div id="worldTip" class="world-tip" aria-hidden="true"></div>
+    <div id="toast" class="toast" role="status" aria-live="polite"></div>
+
+    <div id="seedPicker" class="seed-picker" aria-label="选择种子">
+      <span>选择种子</span>
+      <button class="seed-option" data-seed="carrot" type="button" aria-pressed="true">
+        <svg><use href="#i-carrot"></use></svg><b>胡萝卜</b><small>45 秒</small>
+      </button>
+      <button class="seed-option" data-seed="tomato" type="button" aria-pressed="false">
+        <svg><use href="#i-tomato"></use></svg><b>小番茄</b><small>55 秒</small>
+      </button>
+      <button class="seed-option" data-seed="pumpkin" type="button" aria-pressed="false">
+        <svg><use href="#i-pumpkin"></use></svg><b>南瓜</b><small>70 秒</small>
+      </button>
+    </div>
+
+    <div class="action-hint" aria-live="polite">
+      <span id="actionToolName">采集</span>
+      <p id="actionText">点击椰树或礁石，收集建造材料。</p>
+    </div>
+
+    <nav class="tool-dock" aria-label="工具">
+      <button class="tool-button is-active" data-tool="collect" type="button" aria-pressed="true">
+        <span class="keycap">1</span><svg><use href="#i-axe"></use></svg><b>采集</b>
+      </button>
+      <button class="tool-button" data-tool="till" type="button" aria-pressed="false">
+        <span class="keycap">2</span><svg><use href="#i-hoe"></use></svg><b>开垦</b>
+      </button>
+      <button class="tool-button" data-tool="plant" type="button" aria-pressed="false">
+        <span class="keycap">3</span><svg><use href="#i-seed"></use></svg><b>播种</b>
+        <small id="seedBadge">胡萝卜</small>
+      </button>
+      <span class="dock-divider" aria-hidden="true"></span>
+      <button class="tool-button" data-tool="water" type="button" aria-pressed="false">
+        <span class="keycap">4</span><svg><use href="#i-water"></use></svg><b>浇水</b>
+      </button>
+      <button class="tool-button" data-tool="build" type="button" aria-pressed="false">
+        <span class="keycap">5</span><svg><use href="#i-hammer"></use></svg><b>建造</b>
+      </button>
+      <button class="tool-button" data-tool="harvest" type="button" aria-pressed="false">
+        <span class="keycap">6</span><svg><use href="#i-basket"></use></svg><b>收获</b>
+      </button>
+    </nav>
+
+    <p class="view-help">拖动旋转小岛 · 滚轮缩放 · 点击地面移动</p>
+
+    <section id="introOverlay" class="overlay intro-overlay" aria-labelledby="introTitle">
+      <div class="intro-sun" aria-hidden="true"></div>
+      <div class="intro-content">
+        <span class="eyebrow">TIDEBOUND · 孤岛田园</span>
+        <h1 id="introTitle">潮汐一隅</h1>
+        <p class="intro-lead">潮水送来一袋种子，也把你留在了海上。<br>把荒岛变成可以安睡的家。</p>
+        <div class="intro-features" aria-label="游戏特色">
+          <span><b>01</b>砍木造屋</span>
+          <span><b>02</b>垦田种菜</span>
+          <span><b>03</b>临海而居</span>
+        </div>
+        <div class="intro-actions">
+          <button id="startButton" class="primary-button" type="button">开始新的漂流</button>
+          <button id="continueButton" class="secondary-button" type="button">继续岛上生活</button>
+        </div>
+        <p class="intro-note">鼠标、触屏均可游玩 · 进度自动保存</p>
+      </div>
+      <div class="intro-credit">一座会呼吸的低多边形小岛</div>
+    </section>
+
+    <section id="helpOverlay" class="overlay modal-overlay" aria-labelledby="helpTitle" hidden>
+      <div class="modal-card">
+        <button class="modal-close" data-close="helpOverlay" type="button" aria-label="关闭说明">
+          <svg><use href="#i-close"></use></svg>
+        </button>
+        <span class="eyebrow">FIELD NOTES · 岛上备忘</span>
+        <h2 id="helpTitle">怎样在岛上生活</h2>
+        <div class="help-grid">
+          <div><b>移动与观察</b><p>点击地面走向目标；拖动小岛旋转视角，滚轮缩放。右侧按钮也支持触屏操作。</p></div>
+          <div><b>采集材料</b><p>用「采集斧」点击椰树得木材，点击礁石得石块。每天清晨资源会恢复。</p></div>
+          <div><b>种植照料</b><p>先开垦菜畦，再播下种子。蔬菜只在土壤湿润时生长，成熟后用采收篮收获。</p></div>
+          <div><b>建造与休息</b><p>用「建造锤」点击木屋图纸升级。雨天储水桶每天可补一次淡水；休息会进入下一天。</p></div>
+        </div>
+        <div class="shortcut-line">
+          <span><kbd>1</kbd>—<kbd>6</kbd> 选工具</span>
+          <span><kbd>F</kbd> 吃食物</span>
+          <span><kbd>R</kbd> 休息</span>
+        </div>
+        <div class="modal-actions">
+          <button id="modalSoundButton" class="secondary-button" type="button">声音：开启</button>
+          <button id="resetButton" class="danger-button" type="button">重新开始</button>
+          <button class="primary-button" data-close="helpOverlay" type="button">回到小岛</button>
+        </div>
+      </div>
+    </section>
+
+    <section id="endOverlay" class="overlay modal-overlay end-overlay" aria-labelledby="endTitle" hidden>
+      <div class="modal-card end-card">
+        <div class="end-emblem"><svg><use href="#i-spark"></use></svg></div>
+        <span class="eyebrow">A NEW HORIZON</span>
+        <h2 id="endTitle">烽火已经点亮</h2>
+        <p>你在这座无名小岛上建起了家，也种下了第一季春天。远处的船影正在靠近——而现在，你已经有了留下来的理由。</p>
+        <div class="end-stats">
+          <span><b id="endDays">1</b><small>生活天数</small></span>
+          <span><b id="endHarvest">0</b><small>收获作物</small></span>
+          <span><b id="endHouse">0</b><small>小屋等级</small></span>
+        </div>
+        <div class="modal-actions">
+          <button id="continueIslandButton" class="primary-button" type="button">继续岛居生活</button>
+          <button id="restartEndButton" class="secondary-button" type="button">开启新故事</button>
+        </div>
+      </div>
+    </section>
+
+    <section id="confirmOverlay" class="overlay modal-overlay compact-overlay" aria-labelledby="confirmTitle" hidden>
+      <div class="modal-card confirm-card">
+        <span class="eyebrow">START OVER</span>
+        <h2 id="confirmTitle">重新漂流？</h2>
+        <p>当前岛上的木屋、菜园与日记都会被清空。</p>
+        <div class="modal-actions">
+          <button id="cancelReset" class="secondary-button" type="button">再想想</button>
+          <button id="confirmReset" class="danger-button" type="button">清空并重来</button>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <script src="game.js"></script>
+</body>
+</html>
